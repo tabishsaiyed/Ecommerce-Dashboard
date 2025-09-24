@@ -3,7 +3,7 @@ import Dropdown, { DropdownItem } from "./ui/Dropdown";
 
 export default function Sales() {
   return (
-    <div className="grow bg-white p-2">
+    <div className="grow bg-white p-2 rounded-xl shadow-xl">
       <div className="flex justify-between">
         <p className="font-semibold">Sales target</p>
         <Dropdown

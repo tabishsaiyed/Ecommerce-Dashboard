@@ -1,12 +1,7 @@
 "use client";
 
 import {
-  BellDotIcon,
   MailOpen,
-  MenuIcon,
-  SearchIcon,
-  SettingsIcon,
-  UserCircle,
   UserIcon,
 } from "lucide-react";
 import Image from "next/image";
@@ -14,6 +9,7 @@ import React, { useState } from "react";
 import Dropdown, { DropdownItem } from "./ui/Dropdown";
 
 export default function Navbar() {
+  const [showSearhcModal, setShowSearchModal] = useState(false);
   return (
     <nav className="z-1000   backdrop-blur-lg sticky top-0  flex px-2 py-2 justify-between  border-b-1 shadow-xs shadow-gray-500">
       <div className="flex gap-2">
@@ -30,28 +26,36 @@ export default function Navbar() {
           />
         </svg>
 
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="1em"
-          height="1em"
-          viewBox="0 0 24 24"
-          className="hover:bg-gray-200  rounded-2xl"
-        >
-          <g fill="none">
-            <path
-              fill="currentColor"
-              d="M19 11a8 8 0 1 1-16 0a8 8 0 0 1 16 0"
-              opacity=".16"
-            />
-            <path
-              stroke="currentColor"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d="m21 21l-4.343-4.343m0 0A8 8 0 1 0 5.343 5.343a8 8 0 0 0 11.314 11.314"
-            />
-          </g>
-        </svg>
+
+        <div className="hover:bg-gray-200  px-1 rounded-lg" onClick={
+          ()=>{
+            setShowSearchModal(prev=>!prev)
+          }
+        }>
+          {/* Search icon */}
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+            
+          >
+            <g fill="none">
+              <path
+                fill="currentColor"
+                d="M19 11a8 8 0 1 1-16 0a8 8 0 0 1 16 0"
+                opacity=".16"
+              />
+              <path
+                stroke="currentColor"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="m21 21l-4.343-4.343m0 0A8 8 0 1 0 5.343 5.343a8 8 0 0 0 11.314 11.314"
+              />
+            </g>
+          </svg>
+        </div>
       </div>
       <div className="flex gap-3">
         {/* Languages menu */}

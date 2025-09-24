@@ -3,7 +3,7 @@ import Dropdown, { DropdownItem } from "./ui/Dropdown";
 import { ShoppingCart, SmartphoneIcon, StoreIcon } from "lucide-react";
 export default function ChannelRevenue() {
   return (
-    <div className="grow bg-white rounded-xl shadow-2xl p-4">
+    <div className="grow bg-white rounded-xl shadow-xl p-4">
       <div className="flex justify-between">
         <p className="font-semibold">Channel Revenue</p>
         <Dropdown

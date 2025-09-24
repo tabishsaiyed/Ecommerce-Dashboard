@@ -1,7 +1,7 @@
 import React from "react";
 export default function Products() {
   return (
-    <div className="grow bg-white p-2">
+    <div className="grow bg-white rounded-xl shadow-xl p-2">
       <div className="flex w-full justify-between mb-2">
         <span className="font-semibold">Top Product</span>
         <button className="bg-gray-200 rounded-md p-1 ">View All</button>

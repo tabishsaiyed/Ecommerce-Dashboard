@@ -10,10 +10,10 @@ export default function Dropdown({
 }) {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <div className=" relative w-fit" onClick={() => setIsOpen((prev) => !prev)}>
+    <div className="z-100   relative w-fit" onClick={() => setIsOpen((prev) => !prev)}>
       {trigger}
       {isOpen && (
-        <ul className="z-100 min-w-max  flex flex-col mt-2 absolute top-full right-0 rounded-lg shadow-2xl shadow-gray-700">
+        <ul className="bg-white min-w-max backdrop-blur-2xl  flex flex-col mt-2 absolute top-full right-0 rounded-lg shadow-md shadow-gray-700">
           {children}
         </ul>
       )}

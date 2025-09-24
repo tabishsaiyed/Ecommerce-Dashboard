@@ -5,13 +5,13 @@ import {
   ShoppingBasket,
 } from "lucide-react";
 import React from "react";
-import LineChart, { ChartLineInteractive } from "./LineChart";
+import { ChartLineInteractive } from "./LineChart";
 import Dropdown, { DropdownItem } from "./ui/Dropdown";
 
 export default function Overview() {
   return (
-    <div>
-      <div className="p-4 overflow-hidden flex flex-col justify-between bg-white ">
+    <div className="bg-white rounded-xl shadow-lg p-4">
+      <div className="p-4 overflow-hidden flex flex-col  justify-between bg-white ">
         <div className="flex justify-between">
           <p>Overview</p>
           <Dropdown
@@ -24,18 +24,23 @@ export default function Overview() {
           </Dropdown>
         </div>
 
-        <div className="flex gap-2 bg-gray-100 rounded-lg text-black p-2">
+        <div className="grid  grid-cols-1 md:grid-cols-3  gap-2 bg-gray-100 rounded-lg text-black p-2">
           <button>
-            <div className="flex flex-col  text-left">
-              <DollarSign
-                width={20}
-                className="p-1 bg-lime-200 w-fit rounded-2xl"
-              />
+            <div className="flex  flex-col  justify-between   text-left">
+              <div>
+                <DollarSign
+                  width={20}
+                  className="p-1 bg-lime-200 w-fit rounded-2xl"
+                />
+              </div>
+              <div>
+
               <span>Profit</span>
               <h3 className="text-2xl">$82,373.21</h3>
               <span>
                 <span className="text-lime-400">+10%</span> from last month
               </span>
+              </div>
             </div>
           </button>
           <button>
